@@ -1,0 +1,26 @@
+[package]
+name = "xadrez"
+version = "0.1.0"
+edition = "2021"
+description = "Xadrez com análise de partidas (PGN), motor próprio e Stockfish local"
+
+[lib]
+name = "xadrez"
+path = "src/lib.rs"
+
+[[bin]]
+name = "xadrez"
+path = "src/bin/xadrez.rs"
+
+[[bin]]
+name = "xadrez-stockfish"
+path = "src/bin/xadrez_stockfish.rs"
+
+[dependencies]
+eframe = "=0.27.2"
+
+[profile.dev]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
